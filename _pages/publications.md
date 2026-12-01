@@ -7,6 +7,9 @@ author_profile: true
 
 ## 2027
 
+- Spectral Perturbation based Active Learning for Tiny Object Detection.  
+  **S. Bera**, Md. Islam, S. Bachu, B.S. Manjunath, A. Roy Chowdhury, *Association for the Advancement of Artificial Intelligence (AAAI), 2027*
+
 - [LINGUAL: Language-INtegrated GUidance in Active Learning for Medical Image Segmentation](https://arxiv.org/abs/2511.14028).  
   Md S. Islam, **S. Bera**, S Paul, A. Roy-Chowdhury, *Winter Conference on Applications of Computer Vision (WACV), 2027*
 
