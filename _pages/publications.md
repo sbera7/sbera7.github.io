@@ -26,7 +26,7 @@ author_profile: true
    
 - [Seeing Is Believing! towards Knowledge-Infused Multi-modal Medical Dialogue Generation](https://aclanthology.org/2024.lrec-main.1264) [[code](https://github.com/NLP-RL/KI-MMDG)].  
   A. Tiwari, **S. Bera**, P. Verma, J. Varma Manthena, S. Saha, P. Bhattacharyya, M. Dhar and S. Tiwari.  
-  *Joint International Conference on Computational Linguistics, Language Resource and Evaluation (LREC-COLING) 2024*  
+  *International Conference on Computational Linguistics, Language Resource and Evaluation (LREC-COLING) 2024*  
 
 - [Yes, this is what I was looking for! Towards Multi-modal Medical Consultation Concern Summary Generation](https://arxiv.org/abs/2401.05134) [[code](https://github.com/NLP-RL/MMCSG)].  
   A. Tiwari, **S. Bera**, S. Saha, P. Bhattacharya, S. Ghosh, M. Dhar.  
